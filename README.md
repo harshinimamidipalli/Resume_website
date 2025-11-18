@@ -54,18 +54,6 @@ root/
 
 ---
 
-## 📸 Preview (Screenshots)
-
-
-
-Example:
-
-/assets/screenshots/home.png
-/assets/screenshots/projects.png
-
-
----
-
 ## 🔗 Live Demo (if deployed)
 
 **Website:** https://harshinimamidipalli.github.io/Resume_website/ 
