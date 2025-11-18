@@ -56,7 +56,7 @@ root/
 
 ## 📸 Preview (Screenshots)
 
-_Add screenshots of homepage, education page, skills page, contact form, etc here_
+
 
 Example:
 
@@ -68,7 +68,7 @@ Example:
 
 ## 🔗 Live Demo (if deployed)
 
-**Website:** _link will be added after deployment_
+**Website:** https://harshinimamidipalli.github.io/Resume_website/ 
 
 ---
 
