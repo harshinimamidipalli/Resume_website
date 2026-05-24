@@ -54,7 +54,7 @@ root/
 
 ---
 
-## 🔗 Live Demo (if deployed)
+## 🔗 Live Demo 
 
 **Website:** https://harshinimamidipalli.github.io/Resume_website/ 
 
@@ -68,12 +68,6 @@ root/
 - Add contact form with backend support
 - Convert to React.js version
 - Add blog / achievements timeline
-
----
-
-## 📄 License
-
-This project is publicly available under the **MIT License**.
 
 ---
 
